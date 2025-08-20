@@ -11,3 +11,7 @@ export default class Car extends Transport {
         return 60;
     }
 }
+
+
+
+
